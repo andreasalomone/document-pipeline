@@ -1,0 +1,16 @@
+{
+  "name": "document-uploader-component",
+  "version": "1.0.0",
+  "main": "DocumentUploader.tsx",
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "framer-motion": "^10.0.0",
+    "lucide-react": "^0.290.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0"
+  }
+}
